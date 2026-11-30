@@ -17,12 +17,12 @@ Source:
 
 Leclerc J, Seiler C (2026). *conformeR: Conformalized differential
 expression analysis of multi-condition single-cell data*. R package
-version 0.99.1, <https://github.com/juslecl/conformeR>.
+version 0.99.2, <https://github.com/juslecl/conformeR>.
 
     @Manual{,
       title = {conformeR: Conformalized differential expression analysis of multi-condition single-cell data},
       author = {Justine Leclerc and Christof Seiler},
       year = {2026},
-      note = {R package version 0.99.1},
+      note = {R package version 0.99.2},
       url = {https://github.com/juslecl/conformeR},
     }
