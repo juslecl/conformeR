@@ -1,17 +1,17 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/LICENSE-text.html</loc></url>
-<url><loc>/LICENSE.html</loc></url>
-<url><loc>/articles/conformeR-introduction.html</loc></url>
-<url><loc>/articles/index.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/conformeR-package.html</loc></url>
-<url><loc>/reference/conformeR.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
-<url><loc>/reference/plotter_conformal_clustering.html</loc></url>
-<url><loc>/reference/plotter_conformal_selection.html</loc></url>
-<url><loc>/reference/sce_reduced.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/404.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/LICENSE-text.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/LICENSE.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/articles/conformeR-introduction.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/articles/index.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/authors.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/index.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/news/index.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/reference/conformeR-package.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/reference/conformeR.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/reference/index.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/reference/plotter_conformal_clustering.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/reference/plotter_conformal_selection.html</loc></url>
+<url><loc>https://juslecl.github.io/conformeR/reference/sce_reduced.html</loc></url>
 </urlset>
 

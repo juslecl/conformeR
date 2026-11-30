@@ -1,0 +1,82 @@
+# conformeR
+
+![](reference/figures/logo.png)
+
+Conformal clustering of gene differential expression.
+
+`conformeR` is a wrapper around the
+[LEMUR](https://github.com/const-ae/lemur) R package that adds
+uncertainty quantification to LEMUR’s neighborhood on predicted
+differential expression, using conformal prediction, and without
+altering the underlying model.
+
+## Installation
+
+`conformeR` is available from Bioconductor:
+
+``` r
+
+if (!requireNamespace("BiocManager", quietly = TRUE)) {
+    install.packages("BiocManager")
+}
+BiocManager::install("conformeR")
+```
+
+The development version can be installed from GitHub:
+
+``` r
+
+BiocManager::install("juslecl/conformeR")
+```
+
+## Usage
+
+``` r
+
+library(conformeR)
+```
+
+See
+[`?conformeR`](https://juslecl.github.io/conformeR/reference/conformeR.md)
+for the main entry point.
+
+## Vignette
+
+Open it with:
+
+``` r
+
+browseVignettes("conformeR")
+```
+
+or, from the R console:
+
+``` r
+
+vignette("conformeR")
+```
+
+## Paper
+
+Stay tuned!
+
+# Package index
+
+## All functions
+
+- [`conformeR()`](https://juslecl.github.io/conformeR/reference/conformeR.md)
+  : LEMUR analysis for neighborhoods on predicted gene differential
+  expression with conformal methods
+- [`plotter_conformal_clustering()`](https://juslecl.github.io/conformeR/reference/plotter_conformal_clustering.md)
+  : Plot conformal clustering results on the LEMUR embedding
+- [`plotter_conformal_selection()`](https://juslecl.github.io/conformeR/reference/plotter_conformal_selection.md)
+  : Plot conformal selection results on the LEMUR embedding
+- [`sce_reduced`](https://juslecl.github.io/conformeR/reference/sce_reduced.md)
+  : Example single-cell dataset
+
+# Articles
+
+### All vignettes
+
+- [Getting Started with
+  conformeR](https://juslecl.github.io/conformeR/articles/conformeR-introduction.md):
