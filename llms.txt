@@ -1,7 +1,5 @@
 # conformeR
 
-![](reference/figures/logo.png)
-
 Conformal clustering of gene differential expression.
 
 `conformeR` is a wrapper around the
