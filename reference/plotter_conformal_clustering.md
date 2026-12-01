@@ -27,9 +27,9 @@ group is given in each panel title.
 
 ``` r
 plotter_conformal_clustering(
-  conformer_output,
-  genes_to_plot,
-  min_cells_contour = 30
+    conformer_output,
+    genes_to_plot,
+    min_cells_contour = 30
 )
 ```
 
